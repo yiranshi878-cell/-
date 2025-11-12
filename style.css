@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #ffb6c1, #ffe4e1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Comic Sans MS", cursive;
+  overflow: hidden;
+}
+
+.container {
+  text-align: center;
+  color: #ff1493;
+}
+
+h1 {
+  font-size: 2.5em;
+  animation: glow 2s infinite alternate;
+}
+
+p {
+  font-size: 1.2em;
+}
+
+button {
+  margin-top: 20px;
+  font-size: 1em;
+  background-color: #ff69b4;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 5px #fff, 0 0 10px pink; }
+  to { text-shadow: 0 0 20px hotpink, 0 0 30px deeppink; }
+}
